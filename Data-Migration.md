@@ -1,0 +1,5 @@
+# How to handle the missing data
+## For the existing applicants
+Their email is registered in the database so what one could do is send out an email to each of them containing a temporary, one time use password, that is set to expire after a set amount of time, and a link to which they can use their email and the temporary password to login in. After this step they would be prompted to set a username and a password for their account that would be saved into the database. Final step would be for the page to tell them it has been updated, or an appropriate error message, and to close the window.
+## For the existing recruiters
+When they log in we retrieve the person from the database. If we then detect that their personal number or email is null we could display a pop-down telling the user this and asking them to click it to update it. Clicking it would take them to a page opened in another tab where they can update these two fields. After updating the page will tell them it has been updated, or give an appropriate error if it couldn’t, and then tell them to close the page. This page should only be accessible by clicking the pop-down.
